@@ -153,7 +153,7 @@ const new_opt = "__new__";
  * Your app's public address, once you've deployed it in Problem 13, such as
  * "https://your-username.github.io/animator/".
  */
-export const public_url = "";
+export const public_url = "https://ctspam.github.io/animator/";
 
 /**
  * Set to True if you would like your app's URL included in the course gallery.
@@ -168,7 +168,7 @@ export const video_url = "";
 /**
  * Set to True if you would like your video included in the course gallery.
  */
-export const include_video_in_gallery = false;
+export const include_video_in_gallery = true;
 
 function source_of(library, name) {
   return $result.unwrap($list.key_find(library, name), default_code);
@@ -811,10 +811,10 @@ export function main() {
       "Pattern match failed, no pattern matched the value.",
       {
         value: $,
-        start: 14710,
-        end: 14759,
-        pattern_start: 14721,
-        pattern_end: 14726
+        start: 14743,
+        end: 14792,
+        pattern_start: 14754,
+        pattern_end: 14759
       }
     )
   }
