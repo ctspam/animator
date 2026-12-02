@@ -163,9 +163,12 @@ function render() {
       drawUpToU(p, u);
     }
   }
-  // Robots go on top of every trail. Unlike a trail, a robot is shown before
-  // its start time too, waiting at its first point (u = 0).
+  // Robots go on top of every trail, but only while their trail is being
+  // drawn (or erased, at negative speed): strictly between its start and end
+  // times. A robot that hasn't started yet or has finished is hidden, so it
+  // never covers the drawing.
   for (const r of robots) {
+    if (clock <= r.start || clock >= r.end) continue;
     const pose = robotPose(r, penU(r));
     if (pose) drawRobot(pose, r.color);
   }
